@@ -488,6 +488,11 @@
       돈키호테 쿠폰
     </button>
 
+    <button class="pack-btn" onclick="openJr()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></svg>
+      JR 지정석
+    </button>
+
     <div class="segment-label seg-sapporo"><span class="dot"></span>삿포로<span class="rule"></span></div>
     <div class="timeline">
 
@@ -938,6 +943,34 @@
       <p style="color:var(--ink-soft); font-size:12px;">※ 쿠폰·이벤트 조건은 예고 없이 바뀔 수 있어서, 매장 가기 전에 링크에서 최신 내용을 다시 확인하는 걸 추천해요.</p>
     </div>
     <div class="tip-foot"><button onclick="closeCoupon()">닫기</button></div>
+  </div>
+</div>
+
+<div class="tip-modal" id="jrModal" onclick="if(event.target===this) closeJr()">
+  <div class="tip-sheet">
+    <div class="tip-head">
+      <h3>JR 지정석 (u시트)</h3>
+      <div class="tip-close" onclick="closeJr()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </div>
+    </div>
+    <div class="tip-body" style="padding:16px 18px; font-size:13.5px; line-height:1.7; color:var(--ink);">
+      <p><b>쾌속 에어포트 4호차 = u시트 (전 구간 지정석)</b><br>
+      승차권과 별도로 지정권 <b>어른 ¥1,000 · 어린이 ¥500</b><br>
+      IC카드만으로는 못 앉음 — 지정권 따로 구매</p>
+      <p><b>지우 (만 4세)</b><br>
+      무릎에 앉히면 무료<br>
+      자리를 따로 쓰면 어린이 승차권 + 지정권 ¥500<br>
+      자유석은 자리를 써도 무료</p>
+      <p><b>사는 곳</b><br>
+      개찰구 앞 지정석 발매기(指定席券売機) 또는 창구(みどりの窓口)<br>
+      Day 3 삿포로역에서 Day 4 것도 함께 구매</p>
+      <p><b>창구에 보여주기 — Day 1</b></p>
+      <div lang="ja" style="font-size:17px; line-height:1.75; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:8px 0 4px;">快速エアポート uシート(指定席)<br>新千歳空港 → 札幌<br>大人2名、幼児1名(膝の上)<br>次の列車でお願いします。</div>
+      <p><b>창구에 보여주기 — Day 3 · Day 4</b></p>
+      <div lang="ja" style="font-size:17px; line-height:1.75; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:8px 0 4px;">快速エアポート uシート(指定席)<br>① 今日 札幌 → 小樽<br>② 12月8日 小樽築港 → 新千歳空港<br>大人2名、幼児1名(座席を使います)</div>
+    </div>
+    <div class="tip-foot"><button onclick="closeJr()">닫기</button></div>
   </div>
 </div>
 
@@ -2019,6 +2052,14 @@
   }
   function closeCoupon(){
     document.getElementById('couponModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function openJr(){
+    document.getElementById('jrModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeJr(){
+    document.getElementById('jrModal').classList.remove('open');
     document.body.style.overflow = '';
   }
 
