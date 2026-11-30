@@ -461,14 +461,13 @@
           </div>
           <ul class="schedule">
             <li>08:00 팔마 입항</li>
-            <li class="transit">08:20 하선 → 대성당 앞 파르크 데 라 마르: 택시 약 15분 (€15~20)</li>
-            <li>08:40~09:15 파르크 데 라 마르(Parc de la Mar) 연못 앞 — 대성당(La Seu) 반영샷 (오전 이른 시간 추천, 오후엔 역광)</li>
-            <li class="transit">09:15 대성당 → 산타 카탈리나 지구: 택시</li>
-            <li>09:35~11:00 산타 카탈리나 지구 — 컬러풀한 골목·카페 인생샷</li>
-            <li class="transit">11:00 산타 카탈리나 → 해안 산책로(Passeig Marítim): 도보 약 10분</li>
-            <li>11:10~12:30 해안 산책로·해변 자유시간 (물놀이 가능)</li>
-            <li>12:30~14:00 점심 및 시내 자유시간</li>
-            <li class="transit">14:00 해안 산책로 → 항구: EMT 1번 버스(해안도로 정류장, 항구 정류장 하차) 또는 택시</li>
+            <li class="transit">08:20 하선 → 렌터카 인수 (식스트 팔마 항구 지점 · 국제운전면허증·면허증 원본 · 카시트 예약)</li>
+            <li class="transit">08:40 팔마 → 칼라도르(Cala d'Or): 렌터카 약 1시간</li>
+            <li>09:45~12:30 칼라 그란(Cala Gran) 해변 — 잔잔한 만에서 물놀이, 놀이터·화장실·샤워·선베드</li>
+            <li>점심은 해변 바·식당에서</li>
+            <li class="transit">12:45 칼라도르 → 팔마: 렌터카 약 1시간</li>
+            <li>13:45~14:15 파르크 데 라 마르(Parc de la Mar) 연못 앞 — 대성당(La Seu) 사진</li>
+            <li class="transit">14:15 렌터카 반납 → 항구</li>
             <li>15:00까지 승선 권장 (출항 16:00, 1시간 전 도착)</li>
           </ul>
           <button class="meal-btn" onclick="openMeal('day4','5.10 (월) · 팔마 데 마요르카')">
@@ -944,8 +943,7 @@
     day2:  { b: "호텔 조식 또는 자유식사", l: "동물원 안 자유식사", d: "람블라스 거리 자유식사 (보케리아 시장 간식 포함)" },
     day3:  { b: "호텔 조식 또는 자유식사", l: "바르셀로네타 해산물 점심", d: "크루즈 첫날 저녁 — 메인다이닝룸/뷔페 (선내 포함)" },
     day4:  { b: "크루즈 조식 뷔페 (선내 포함)", l: [
-              { name: "Ca'n Joan de s'Aigo — 엔사이마다·아몬드 아이스크림·핫초코", place: "Ca'n Joan de s'Aigo, Carrer de Can Sanç, Palma", desc: "1700년 창업, 팔마에서 가장 오래된 카페 · 매일 08–21시" },
-              { name: "그 외 팔마 시내 자유식사 또는 선내 복귀 후 점심" }
+              { name: "칼라 그란 해변 바·식당에서 점심", place: "Cala Gran, Cala d'Or, Mallorca" }
             ], d: "크루즈 저녁 — 메인다이닝룸 (선내 포함)" },
     day5:  { b: "크루즈 조식 뷔페 (선내 포함)", l: [
               { name: "Le Miramar — 부야베스", place: "Le Miramar, 12 Quai du Port, Marseille", desc: "구항구 · 부야베스 헌장 레시피 · 점심 12:00–14:30 (월 휴무)" },
@@ -1299,6 +1297,7 @@
     'Barcelona Cruise Port'                  : [41.3639, 2.1660],
     'Palma de Mallorca Cruise Port'          : [39.5595, 2.6339],
     'Palma Cathedral, Mallorca, Spain'       : [39.5673, 2.6474],
+    'Cala Gran, Cala d\'Or, Mallorca, Spain' : [39.3733, 3.2323],
     'Marseille Cruise Terminal, France'      : [43.3480, 5.3630],
     'Vieux Port, Marseille, France'          : [43.2951, 5.3739],
     'La Spezia Cruise Terminal, Italy'       : [44.1024, 9.8241],
@@ -1472,9 +1471,9 @@
     { day:'Day 03', date:'5.9(일)', seg:'seg-barcelona', stops:['바르셀로나 시내','크루즈터미널'],
       connectors:[{icon:'transit',text:'택시/도보 · 약 20~30분'}],
       map: mapFrame(['Sagrada Familia, Barcelona, Spain','Barcelona Cruise Port']) },
-    { day:'Day 04', date:'5.10(월)', seg:'seg-cruise', stops:['팔마 크루즈 항구','팔마 대성당·구시가지'],
-      connectors:[{icon:'transit',text:'택시 약 15분'}],
-      map: mapFrame(['Palma de Mallorca Cruise Port','Palma Cathedral, Mallorca, Spain']) },
+    { day:'Day 04', date:'5.10(월)', seg:'seg-cruise', stops:['팔마 크루즈 항구','칼라 그란 (칼라도르)','팔마 대성당'],
+      connectors:[{icon:'transit',text:'렌터카 약 1시간'},{icon:'transit',text:'렌터카 약 1시간'}],
+      map: mapFrame(['Palma de Mallorca Cruise Port','Cala Gran, Cala d\'Or, Mallorca, Spain','Palma Cathedral, Mallorca, Spain']) },
     { day:'Day 05', date:'5.11(화)', seg:'seg-cruise', stops:['마르세유 크루즈터미널','구항구(Vieux Port)'],
       connectors:[{icon:'transit',text:'무료셔틀→졸리에트 + 버스 82·55 · 택시'}],
       map: mapFrame(['Marseille Cruise Terminal, France','Vieux Port, Marseille, France']) },
