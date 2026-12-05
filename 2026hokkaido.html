@@ -529,7 +529,6 @@
             <li class="cont"><span class="li-time"></span><span class="li-text">아피아(칼디)·스텔라플레이스(시키마르셰·러쉬) 쇼핑</span></li>
             <li class="cont"><span class="li-time"></span><span class="li-text">요쓰바 화이트 코지 스텔라플레이스점 — 소프트크림</span></li>
             <li class="cont"><span class="li-time"></span><span class="li-text">포켓몬센터 삿포로 (다이마루 8F, 20:00까지)</span></li>
-            <li><span class="li-time"></span><span class="li-text">몽벨 아카렌가테라스 — 몬타베어 가방</span></li>
             <li><span class="li-time"></span><span class="li-text">숙소 체크인</span></li>
             <li class="cont"><span class="li-time"></span><span class="li-text">숙소에서 휴식·낮잠</span></li>
             <li><span class="li-time"></span><span class="li-text">뮌헨 크리스마스 마켓 (오도리 공원 2초메, 21:00까지) — 갈 수 있으면</span></li>
@@ -575,6 +574,7 @@
             <li><span class="li-time"></span><span class="li-text">토리톤 스시로 이동, 웨이팅 등록</span></li>
             <li class="cont"><span class="li-time"></span><span class="li-text">대기 중 삿포로맥주박물관 관람</span></li>
             <li class="cont"><span class="li-time"></span><span class="li-text">점심: 토리톤 스시 (회전초밥)</span></li>
+            <li><span class="li-time"></span><span class="li-text">몽벨 삿포로 팩토리점 (2조관 3F, 아웃렛 병설) — 몬타베어 가방</span></li>
             <li><span class="li-time"></span><span class="li-text">AOAO 가는 길에 쇼핑: 다이소 2초메점 → 휴먼메이드 (19:00 마감) → 모유쿠</span></li>
             <li><span class="li-time"></span><span class="li-text">AOAO SAPPORO 수족관 (모유쿠) <span class="tag">예매</span></span></li>
             <li><span class="li-time">16:00</span><span class="li-text">뮌헨 크리스마스 마켓 (오도리 공원 1·2초메, 21:00까지) — Day 1에 못 갔으면</span></li>
@@ -783,7 +783,7 @@
       <div class="cost-row"><div class="cost-label">다이슨 대여<small>출발 전 예약 · <b>₩18,200 실지출</b></small></div><div class="cost-amount paid">₩18,200</div></div>
       <div class="cost-row"><div class="cost-label">[JR] 공항 → 삿포로역<small>쾌속 에어포트 u시트 3명 · 카드 · <b>¥5,570 실지출</b></small></div><div class="cost-amount paid">₩49,016</div></div>
       <div class="cost-row"><div class="cost-label">점심 · 수프카레 트레져<small>오도리, 구글평점 4.4</small></div><div class="cost-amount planned">₩30,000</div></div>
-      <div class="cost-row"><div class="cost-label">쇼핑<small>몽벨·칼디·시키 마르셰·로손, 리스트 가격 합계 ¥16,050</small></div><div class="cost-amount planned">₩141,000</div></div>
+      <div class="cost-row"><div class="cost-label">쇼핑<small>칼디·시키 마르셰·로손 (몽벨은 Day 2), 리스트 가격 합계 ¥16,050</small></div><div class="cost-amount planned">₩141,000</div></div>
       <div class="cost-row"><div class="cost-label">러쉬 (모유쿠)<small>면세 · 글로벌 블루 · <b>¥5,980 실지출</b></small></div><div class="cost-amount paid">₩52,624</div></div>
       <div class="cost-row"><div class="cost-label">저녁 · 호르몬풍토 스스키노점<small>숯불 징기스칸, 20:00 예약 3명, 어림잡은 금액</small></div><div class="cost-amount planned">₩100,000</div></div>
       <div class="cost-row"><div class="cost-label">[지하철] 스스키노 왕복<small>¥3,000 (다회 이용)</small></div><div class="cost-amount planned">₩26,400</div></div>
@@ -1506,13 +1506,12 @@
         {label:'수프카레 트레져 (점심, 오도리)', place:'北海道札幌市中央区南2条西1丁目8番地2 アスカビル1F', exact:true},
         {label:'칼디·시키마르셰·러쉬·로손 (아피아·스텔라플레이스·호텔 1F, 돌아오는 길)', place:'Apia, Sapporo, Japan', exact:false},
         {label:'요쓰바 화이트 코지 (소프트크림) · 포켓몬센터 (다이마루 8F)', place:'よつ葉ホワイトコージ 札幌ステラプレイス店, Sapporo, Japan', exact:false},
-        {label:'몽벨 아카렌가테라스 (쇼핑)', place:'Mont-bell Akarenga Terrace, Sapporo, Japan', exact:false},
         {label:'Keikyu EX Hotel Sapporo (체크인 · 저녁 전까지 휴식)', place:'Keikyu EX Hotel Sapporo, Japan', exact:false},
         {label:'다누키 코미치 (유바리 멜론)', place:'狸COMICHI, Sapporo, Japan', exact:false},
         {label:'호르몬풍토 스스키노점 (저녁 17:30 또는 20:00 예약)', place:'화로구이 징기스칸 호르몬풍토 스스키노점, 삿포로', exact:false},
         {label:'숙소 (복귀)', place:'Keikyu EX Hotel Sapporo, Japan', exact:false}
       ],
-      connectors:[{icon:'transit',text:'JR · 약 37분'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철 난보쿠선 삿포로 → 오도리'},{icon:'transit',text:'지하철 오도리 → 삿포로'},{icon:'transit',text:'치카호 지하보도'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철 스스키노行'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철 복귀'}],
+      connectors:[{icon:'transit',text:'JR · 약 37분'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철 난보쿠선 삿포로 → 오도리'},{icon:'transit',text:'지하철 오도리 → 삿포로'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철 스스키노行'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철 복귀'}],
       map: mapFrame(['New Chitose Airport, Japan','Sapporo Station, Japan','Keikyu EX Hotel Sapporo, Japan']) },
     { day:'Day 02', date:'12.6(일)', seg:'seg-sapporo', stops:[
         {label:'삿포로 숙소', place:'Keikyu EX Hotel Sapporo, Japan', exact:false},
@@ -1520,6 +1519,7 @@
         {label:'토리톤 스시 (웨이팅 등록)', place:'北海道札幌市東区北8条東5丁目19-1', exact:true},
         {label:'삿포로맥주박물관 (대기 중 관람)', place:'Sapporo Beer Museum, Japan', exact:false},
         {label:'토리톤 스시 (점심)', place:'北海道札幌市東区北8条東5丁目19-1', exact:true},
+        {label:'몽벨 삿포로 팩토리점 (쇼핑)', place:'モンベル サッポロファクトリー店, Sapporo, Japan', exact:false},
         {label:'다누키코지 쇼핑 (다이소·휴먼메이드·모유쿠)', place:'HUMAN MADE SAPPORO, The Knot Sapporo, Japan', exact:false},
         {label:'AOAO SAPPORO 수족관 (펭귄·터치풀)', place:'moyuk SAPPORO, Sapporo, Japan', exact:false},
         {label:'뮌헨 크리스마스 마켓 (오도리 공원 1·2초메)', place:'大通公園 西2丁目 ミュンヘン・クリスマス市, Sapporo, Japan', exact:false},
@@ -1529,7 +1529,7 @@
         {label:'이치반보시 키무라(一番星きむら) (야식, 스스키노)', place:'北海道札幌市中央区南6条西3 ススキノ中央ビル9階', exact:true},
         {label:'숙소 (최종 복귀)', place:'Keikyu EX Hotel Sapporo, Japan', exact:false}
       ],
-      connectors:[{icon:'transit',text:'도보 (삿포로역 통과)'},{icon:'transit',text:'도보/택시'},{icon:'transit',text:'도보권'},{icon:'transit',text:'도보'},{icon:'transit',text:'지하철/택시 → 오도리'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보/지하철'},{icon:'transit',text:'지하철 스스키노行'},{icon:'transit',text:'지하철 복귀'}],
+      connectors:[{icon:'transit',text:'도보 (삿포로역 통과)'},{icon:'transit',text:'도보/택시'},{icon:'transit',text:'도보권'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보/택시'},{icon:'transit',text:'지하철 도자이선/택시 → 오도리'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보'},{icon:'transit',text:'도보/지하철'},{icon:'transit',text:'지하철 스스키노行'},{icon:'transit',text:'지하철 복귀'}],
       map: mapFrame(['Sapporo, Japan']) },
     { day:'Day 03', date:'12.7(월)', seg:'seg-otaru', stops:[
         {label:'삿포로 숙소 체크아웃 (짐 보관 요청)', place:'Keikyu EX Hotel Sapporo, Japan', exact:false},
@@ -1652,7 +1652,7 @@
         '<b>DAISO 다이소</b> 트리트먼트 빗 달린 헤어집게핀 (금속 없음, 젖어도 녹 안 슴)<span class="jp">髪になじませるトリートメントコームつきヘアクリップ · ¥110</span>'
       ]}
     ]},
-    { store:'🏔 몽벨 아카렌가테라스점 (北2条西4丁目, 치카호 직결)',map:'モンベル 札幌赤れんがテラス店', day:'Day 1', groups:[
+    { store:'🏔 몽벨 삿포로 팩토리점 (北2条東4丁目, 2조관 3F · 10:00~20:00)',map:'モンベル サッポロファクトリー店', day:'Day 2', groups:[
       { cat:'몽벨(mont-bell)', items:[
         '몬타베어 가방<span class="jp">モンベル モンタベア バッグ · ¥3,300</span>',
         '<b>지우</b> 로건 부츠 (키즈 13~25cm, 쿠션착화감, 색상 블루그린·라이트그레이 — 화이트는 미확인)<span class="jp">モンベル ローガンブーツ Kid\'s · ¥5,700~</span>'
