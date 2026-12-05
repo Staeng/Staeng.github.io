@@ -54,7 +54,7 @@
   .hero-meta svg{ width: 14px; height: 14px; opacity: 0.85; }
 
   .tabbar{ position: sticky; top: 0; z-index: 20; display: flex; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 2px 6px rgba(30,42,46,0.05); }
-  .tab{ flex: 1; appearance: none; border: none; background: transparent; font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 13.5px; color: var(--ink-faint); padding: 14px 4px 12px; position: relative; cursor: pointer; }
+  .tab{ flex: 1; appearance: none; border: none; background: transparent; font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 13.5px; color: var(--ink-faint); padding: 14px 2px 12px; position: relative; cursor: pointer; white-space: nowrap; }
   .tab.active{ color: var(--sapporo); }
   .tab.active::after{ content: ""; position: absolute; left: 18%; right: 18%; bottom: 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--sapporo); }
 
@@ -463,7 +463,8 @@
   <button class="tab" data-tab="route">동선</button>
   <button class="tab" data-tab="meals">식사</button>
   <button class="tab" data-tab="budget">비용</button>
-  <button class="tab" data-tab="booking">예약사항</button>
+  <button class="tab" data-tab="booking">예약</button>
+  <button class="tab" data-tab="taxfree">면세</button>
 </div>
 
 <main>
@@ -763,10 +764,10 @@
 
     <div class="budget-summary">
       <div class="total-label">Total Budget</div>
-      <div class="total-amount">₩ 4,273,534</div>
+      <div class="total-amount">₩ 4,306,158</div>
       <div class="split">
-        <div><div class="k">지출완료</div><div class="v paid">₩ 3,086,950</div></div>
-        <div><div class="k">지출예정</div><div class="v planned">₩ 1,186,584</div></div>
+        <div><div class="k">지출완료</div><div class="v paid">₩ 3,139,574</div></div>
+        <div><div class="k">지출예정</div><div class="v planned">₩ 1,166,584</div></div>
       </div>
     </div>
     <p class="budget-note">파란색 = 이미 지출한 항목 · 빨간색 = 지출 예정(예산) 항목입니다.</p>
@@ -782,7 +783,8 @@
       <div class="cost-row"><div class="cost-label">다이슨 대여<small>출발 전 예약 · <b>₩18,200 실지출</b></small></div><div class="cost-amount paid">₩18,200</div></div>
       <div class="cost-row"><div class="cost-label">[JR] 공항 → 삿포로역<small>쾌속 에어포트 u시트 3명 · 카드 · <b>¥5,570 실지출</b></small></div><div class="cost-amount paid">₩49,016</div></div>
       <div class="cost-row"><div class="cost-label">점심 · 수프카레 트레져<small>오도리, 구글평점 4.4</small></div><div class="cost-amount planned">₩30,000</div></div>
-      <div class="cost-row"><div class="cost-label">쇼핑<small>몽벨·칼디·시키 마르셰·러쉬·로손, 리스트 가격 합계 ¥18,350</small></div><div class="cost-amount planned">₩161,000</div></div>
+      <div class="cost-row"><div class="cost-label">쇼핑<small>몽벨·칼디·시키 마르셰·로손, 리스트 가격 합계 ¥16,050</small></div><div class="cost-amount planned">₩141,000</div></div>
+      <div class="cost-row"><div class="cost-label">러쉬 (모유쿠)<small>면세 · 글로벌 블루 · <b>¥5,980 실지출</b></small></div><div class="cost-amount paid">₩52,624</div></div>
       <div class="cost-row"><div class="cost-label">저녁 · 호르몬풍토 스스키노점<small>숯불 징기스칸, 20:00 예약 3명, 어림잡은 금액</small></div><div class="cost-amount planned">₩100,000</div></div>
       <div class="cost-row"><div class="cost-label">[지하철] 스스키노 왕복<small>¥3,000 (다회 이용)</small></div><div class="cost-amount planned">₩26,400</div></div>
       <div class="cost-row"><div class="cost-label">숙소 · Keikyu EX Hotel Sapporo<small>2박 · 클룩 · 12/1 결제 · <b>₩338,687 실지출</b></small></div><div class="cost-amount paid">₩338,687</div></div>
@@ -907,6 +909,26 @@
       </div>
     </div>
 
+  </section>
+
+  <!-- ============ 면세 TAB ============ -->
+  <section class="tab-panel" id="tab-taxfree">
+    <div class="booking-group">
+      <div class="segment-label seg-sapporo" style="margin-top:0;"><span class="dot"></span>면세 처리 기록<span class="rule"></span></div>
+      <div class="booking-card">
+        <div class="booking-rows" style="margin-top:0;">
+          <div class="booking-row"><span class="k">합계</span><span class="v" id="taxfreeTotal">¥5,980 · 1건</span></div>
+        </div>
+      </div>
+      <!-- TAXFREE-ROWS -->
+      <div class="booking-card">
+        <div class="booking-card-head"><div><div class="booking-title">러쉬 (모유쿠)</div></div><div class="booking-code">¥5,980</div></div>
+        <div class="booking-rows">
+          <div class="booking-row"><span class="k">날짜</span><span class="v">12.5(토)</span></div>
+          <div class="booking-row"><span class="k">면세 처리</span><span class="v">글로벌 블루 등록</span></div>
+        </div>
+      </div>
+    </div>
   </section>
 
 </main>
