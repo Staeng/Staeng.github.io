@@ -395,8 +395,10 @@
             <li class="transit">15:00 동물원 → 보른지구: 지하철 L4 시우타데야|빌라 올림피카역 → 하우메 프리메르(Jaume I)역</li>
             <li>15:30~17:30 보른지구·고딕지구 자유산책 — 바르셀로나 대성당, 포르탈 델 안젤 거리</li>
             <li>17:30~18:30 보케리아 시장(라 보케리아) 간식 투어</li>
-            <li>18:30~20:00 람블라스 거리 산책 및 저녁식사</li>
-            <li class="transit">20:00 람블라스 → 호텔: 지하철 또는 택시</li>
+            <li>18:30~19:15 람블라스 거리 산책</li>
+            <li class="transit">19:15 람블라스 → 라 플라우타: 지하철 L1 리세우역 → 우니베르시타트역 (2정거장)</li>
+            <li>19:30~20:45 저녁 — 라 플라우타(La Flauta, Carrer d'Aribau 23)</li>
+            <li class="transit">20:45 라 플라우타 → 호텔: 지하철 또는 택시</li>
           </ul>
           <button class="meal-btn" onclick="openMeal('day2','5.8 (토) · 바르셀로나')">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3v6a2 2 0 0 0 4 0V3M9 9v12M17 3c-1.5 3-1.5 6 0 8v10"/></svg>
@@ -949,7 +951,7 @@
   // 일자별 식사 정보 (문자열 = 자유식사/포함식사 안내, {name,place} = 구글맵 링크)
   const mealData = {
     day1:  { b: "-", l: "기내식 (대한항공)", d: "기내식 (대한항공) 또는 바르셀로나 도착 후 자유식사" },
-    day2:  { b: "호텔 조식 또는 자유식사", l: "동물원 안 자유식사", d: "람블라스 거리 자유식사 (보케리아 시장 간식 포함)" },
+    day2:  { b: "호텔 조식 또는 자유식사", l: "동물원 안 자유식사", d: [ { name: "La Flauta — 타파스", place: "La Flauta, Carrer d'Aribau 23, Barcelona", desc: "우니베르시타트역 인근" } ] },
     day3:  { b: "호텔 조식 또는 자유식사", l: "바르셀로네타 해산물 점심", d: "크루즈 첫날 저녁 — 메인다이닝룸/뷔페 (선내 포함)" },
     day4:  { b: "크루즈 조식 뷔페 (선내 포함)", l: [
               { name: "칼라 그란 해변 바·식당에서 점심", place: "Cala Gran, Cala d'Or, Mallorca" }
