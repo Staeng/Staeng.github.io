@@ -17,7 +17,8 @@ self.addEventListener('activate', function (e) {
     caches.keys()
       .then(function (keys) {
         return Promise.all(keys.map(function (k) {
-          if (k !== CACHE) return caches.delete(k);
+          // 다른 여행 페이지의 캐시는 건드리지 않고, 이 여행의 옛 버전만 지움
+          if (k !== CACHE && k.indexOf('gyeongju2026-') === 0) return caches.delete(k);
         }));
       })
       .then(function () { return self.clients.claim(); })

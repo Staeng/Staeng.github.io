@@ -2115,7 +2115,7 @@
   // 오프라인 대비: 한 번이라도 온라인으로 열어두면 통신이 끊겨도 일정이 열립니다
   if ('serviceWorker' in navigator){
     window.addEventListener('load', function(){
-      navigator.serviceWorker.register('sw-hokkaido.js').catch(function(){});
+      navigator.serviceWorker.register('sw-hokkaido.js', { scope: './2026hokkaido.html' }).catch(function(){});
     });
   }
   function syncOnlineState(){ document.body.classList.toggle('is-offline', !navigator.onLine); }
